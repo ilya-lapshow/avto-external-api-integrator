@@ -1,7 +1,7 @@
 {
   "id": "AS45-11B3900D7921B9EA7EC3",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Инженер интеграций с внешними сервисами",
   "agent": "avto-external-api-integrator",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "c9fed85bcbf5ba178b4ac205dbb93a2bb74060fbf326ac9613fe174b76d9e094"
+  "licensee": "public",
+  "terms_sha256": "a34f9f52a80fdc89a2454245ce027a20f432633904deb595d84f4095316e6698",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

@@ -1,7 +1,7 @@
 ---
 name: avto-external-api-integrator
 description: "Подбери и проверь подключение к API для конкретного рабочего сценария."
-license: "AutoStudio.io | AS45-11B3900D7921B9EA7EC3 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-11B3900D7921B9EA7EC3 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Инженер интеграций с внешними сервисами
 Подбери и проверь подключение к API для конкретного рабочего сценария.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-11B3900D7921B9EA7EC3 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-11B3900D7921B9EA7EC3 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
